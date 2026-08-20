@@ -9,7 +9,6 @@ import config
 from audio_feedback import AudioFeedback
 from spatial import describe_detection, build_sentence
 
-
 # Box colors (BGR) by distance category, for the sighted-caregiver view.
 DISTANCE_COLORS = {
     "very close": (0, 0, 255),   # red

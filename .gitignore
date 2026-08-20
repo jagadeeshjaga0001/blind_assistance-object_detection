@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.vscode/
+
+# YOLO / Ultralytics
+runs/
+weights/
+*.pt
+*.onnx
+*.engine
+
+# OS
+.DS_Store
+Thumbs.db
